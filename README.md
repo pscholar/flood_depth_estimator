@@ -21,10 +21,6 @@
  ![Mask R-CNN Results](src/resources/readme/registered.jpg)  
  ![Mask R-CNN Results](src/resources/readme/depth.jpg)
 
-## Contributors
-
-- **Wasswa Ian Ssenjinja** - Research & Development
-- **Nyankunyi Martin** - Research & Development
 
 ## Repository
 
